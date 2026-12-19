@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10233f">
+  <meta name="description" content="Independent Android app development focused on practical tools, productivity and everyday problem-solving.">
+  <title>VK Apps — Practical Android Applications</title>
+  <style>
+    :root{color-scheme:light;--ink:#14243b;--muted:#5d6b7d;--blue:#2457a6;--blue2:#3975c9;--line:#dce4ef;--paper:#f5f8fc;--white:#fff}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+    a{color:var(--blue);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .top{background:linear-gradient(130deg,#10233f,#2457a6);color:white;padding:72px 22px 78px}
+    .wrap{width:min(1060px,100% - 40px);margin:auto}
+    .eyebrow{font-size:.78rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:#c9dcff}
+    h1{font-size:clamp(2.3rem,6vw,4.2rem);line-height:1.08;letter-spacing:-.04em;max-width:760px;margin:16px 0}
+    .intro{font-size:1.12rem;color:#e2ebfa;max-width:680px;margin:0}
+    .main{padding:48px 0 64px}
+    h2{font-size:1.65rem;letter-spacing:-.02em;margin:0 0 8px}
+    .section-intro{color:var(--muted);margin:0 0 24px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:18px}
+    .card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 28px rgba(24,48,80,.045)}
+    .tag{display:inline-block;border-radius:999px;background:#e8f0fc;color:#214f91;padding:4px 10px;font-size:.76rem;font-weight:700}
+    .card h3{font-size:1.18rem;margin:14px 0 8px}
+    .card p{color:var(--muted);margin:0 0 16px}
+    .links{display:flex;flex-wrap:wrap;gap:14px;font-weight:650;font-size:.94rem}
+    .about{margin-top:42px;background:#eaf0f8;border-radius:18px;padding:26px}
+    footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.9rem}
+    @media(max-width:560px){.top{padding:54px 0 60px}.main{padding-top:34px}.card{padding:20px}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="eyebrow">Independent app development</div>
+      <h1>Useful apps for everyday work and life.</h1>
+      <p class="intro">Building practical Android applications with a focus on clarity, reliability and solving real-world problems.</p>
+    </div>
+  </header>
+  <main class="main wrap">
+    <section aria-labelledby="apps-heading">
+      <h2 id="apps-heading">Apps &amp; projects</h2>
+      <p class="section-intro">A growing collection of tools designed to make everyday tasks simpler.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">Android app</span>
+          <h3>Pay Fixation Calculator</h3>
+          <p>A calculator and reference tool for Central Government pay fixation across CPC transitions, promotions and financial upgradations.</p>
+          <div class="links"><a href="https://github.com/newstartofvk-92/pay-fixation-calculator">Source code on GitHub</a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Android project</span>
+          <h3>PDFwala</h3>
+          <p>A lightweight PDF reader project focused on document organisation and a straightforward reading experience.</p>
+          <div class="links"><a href="https://github.com/newstartofvk-92/PDFwala">Source code on GitHub</a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Android project</span>
+          <h3>Coin Toss</h3>
+          <p>A simple utility for making a quick, random coin toss.</p>
+          <div class="links"><a href="https://github.com/newstartofvk-92/CoinToss">Source code on GitHub</a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Learning &amp; reference</span>
+          <h3>NiyamMitra</h3>
+          <p>A project focused on helping users access Central Government service rules and related learning resources.</p>
+          <div class="links"><a href="https://github.com/newstartofvk-92/ccs-rules-exam">Source code on GitHub</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <p>These projects are developed independently. The goal is to create dependable, easy-to-use digital tools, improve them through testing and feedback, and keep information clear for users.</p>
+      <p class="links"><a href="https://github.com/newstartofvk-92">Visit the GitHub profile</a></p>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year">2026</span> VK Apps. Built with a focus on useful, user-friendly software.</div></footer>
+</body>
+</html>
